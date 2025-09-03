@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", sans-serif;
+}
+
+/* Main container */
+.GamesOra {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+
+  /* Gradient متحرك */
+  background: linear-gradient(270deg, #1d4ed8, #7c3aed, #f59e0b, #f43f5e, #10b981, #3b82f6);
+  background-size: 1200% 1200%;
+  animation: gradientMove 20s ease infinite;
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Title */
+.GamesOra h1 {
+  font-size: 4vw;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+/* Subtitle */
+.GamesOra p {
+  font-size: 2vw;
+  margin-bottom: 2rem;
+}
+
+/* Links container */
+.links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Instagram icon */
+.links a:first-child {
+  font-size: 3vw;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.links a:first-child:hover {
+  transform: scale(1.2);
+}
+
+/* Contact button */
+.contact-btn {
+  padding: 10px 20px;
+  background-color: rgba(255,255,255,0.2);
+  border: 2px solid #fff;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Responsive: tablets */
+@media (max-width: 768px) {
+  .GamesOra h1 { font-size: 8vw; }
+  .GamesOra p { font-size: 4vw; }
+  .links a:first-child { font-size: 6vw; }
+  .contact-btn { font-size: 4vw; padding: 8px 16px; }
+}
+
+/* Responsive: mobile */
+@media (max-width: 480px) {
+  .GamesOra h1 { font-size: 10vw; }
+  .GamesOra p { font-size: 5vw; }
+  .links a:first-child { font-size: 8vw; }
+  .contact-btn { font-size: 5vw; padding: 6px 12px; }
+}
